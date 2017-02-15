@@ -16,3 +16,8 @@
 * @PreUpdate	Executed before the database UPDATE operation.
 * @PostUpdate	Executed after the database UPDATE operation.
 * @PostLoad	Executed after an entity has been loaded into the current persistence context or an entity has been refreshed.
+* Annotate the class for which you want to add interceptor with this
+
+    @EntityListeners(value = {Interceptor.class})
+
+
